@@ -155,3 +155,6 @@ supabase/logs/
 *.njsproj
 *.sln
 *.sw?
+
+# Environment setup guide (contains sensitive credentials)
+environment-setup-guide.md
