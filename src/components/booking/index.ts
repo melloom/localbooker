@@ -1,0 +1,9 @@
+export { default as BookingFlow } from './BookingFlow';
+export { default as HeaderSection } from './HeaderSection';
+export { default as BusinessHoursSection } from './BusinessHoursSection';
+export { default as ContactSection } from './ContactSection';
+export { default as SpecialOffersModal } from './SpecialOffersModal';
+export { default as FAQSection } from './FAQSection';
+export { default as PaymentMethodsSection } from './PaymentMethodsSection';
+export { default as FooterSection } from './FooterSection';
+export { default as AboutMeSection } from './AboutMeSection';

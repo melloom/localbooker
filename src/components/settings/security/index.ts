@@ -1,0 +1,9 @@
+export { default as SecurityOverview } from './SecurityOverview';
+export { default as AuthenticationSettings } from './AuthenticationSettings';
+export { default as PasswordManagement } from './PasswordManagement';
+export { default as AccessControl } from './AccessControl';
+export { default as DeviceManagement } from './DeviceManagement';
+export { default as SecurityActions } from './SecurityActions';
+export { default as SecuritySettingsMain } from './SecuritySettingsMain';
+export { default as SecuritySettingsTabbed } from './SecuritySettingsTabbed';
+export { default as TwoFactorAuth } from './TwoFactorAuth'; 
